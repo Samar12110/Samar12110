@@ -26,7 +26,7 @@ I am based in Patna, moving to Noida, and I can start immediately.
 
 ## Project
 
-**[Online Lost and Found System](https://github.com/Samar12110/online-lost-found-system)**
+**[Online Lost and Found System](https://github.com/Samar12110/online-lost-found-system)**  
 People report a lost or found item with a photo and a map location, search what others have posted, and the app suggests possible matches. Built with Flask, MySQL, Firebase and JavaScript.
 
 ## Contact
