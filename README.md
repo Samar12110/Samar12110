@@ -1,20 +1,18 @@
-# Samar Vijay Singh
+# Hi, I'm Samar Vijay Singh
 
-BCA Graduate 2025 | Python, Flask, MySQL | Looking for entry-level IT support in Noida
+**BCA Graduate 2025 | Aspiring IT Support Engineer | Python, Flask and MySQL**
 
-I finished my BCA at Doon Business School, Dehradun, in 2025, and I am now looking for my first full-time role in IT support.
-I build small web apps with Python, Flask and MySQL, and I like taking a broken thing apart until it works.
-I am based in Patna, moving to Noida, and I can start immediately.
+I am a BCA graduate from Doon Business School, Dehradun, looking for my first full-time role in IT support. I build small web apps with Python, Flask and MySQL, and I am moving to Noida to start my career.
 
-## Open to
+## 👤 About Me
 
-| | |
-|---|---|
-| **Roles** | Desktop support, technical support, data entry, back office |
-| **Location** | Noida and Greater Noida |
-| **Availability** | Immediate |
+- BCA Graduate from Doon Business School, Dehradun (2022-2025)
+- I build small web apps with Python, Flask and MySQL
+- Looking for my first full-time role in desktop support, technical support, data entry or back office
+- Based in Patna, moving to Noida
+- Building projects to get better at the work
 
-## Tech
+## 🛠️ Tech
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -24,12 +22,20 @@ I am based in Patna, moving to Noida, and I can start immediately.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-## Project
+## 🚀 Project
 
 **[Online Lost and Found System](https://github.com/Samar12110/online-lost-found-system)**  
 People report a lost or found item with a photo and a map location, search what others have posted, and the app suggests possible matches. Built with Flask, MySQL, Firebase and JavaScript.
 
-## Contact
+## 🎯 Current Focus
 
-Email: singsamarvijay77@gmail.com
-LinkedIn: [linkedin.com/in/samar-vijay-singh](https://www.linkedin.com/in/samar-vijay-singh)
+- Getting better at Python and SQL
+- Building small projects I can show people
+
+## 📫 Contact
+
+- **Name:** Samar Vijay Singh
+- **Location:** Noida, Uttar Pradesh
+- **Email:** singsamarvijay77@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/samar-vijay-singh
+- **GitHub:** https://github.com/Samar12110
