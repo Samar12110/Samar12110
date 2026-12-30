@@ -2,15 +2,15 @@
 
 **BCA Graduate 2025 | Aspiring IT Support Engineer | Python, Flask and MySQL**
 
-I am a BCA graduate from Doon Business School, Dehradun, looking for my first full-time role in IT support. I build small web apps with Python, Flask and MySQL, and I am moving to Noida to start my career.
+I am a BCA graduate from Doon Business School, Dehradun, looking for my first full-time role in IT support or service desk. I build small web apps with Python, Flask and MySQL. I am based in Patna, and open to relocating anywhere in India.
 
 ## 👤 About Me
 
 - BCA Graduate from Doon Business School, Dehradun (2022-2025)
 - I build small web apps with Python, Flask and MySQL
-- Looking for my first full-time role in desktop support, technical support, data entry or back office
-- Based in Patna, moving to Noida
-- Building projects to get better at the work
+- Looking for my first full-time role in service desk, desktop support or technical support
+- Based in Patna, Bihar. Open to relocation anywhere in India
+- I like taking broken things apart
 
 ## 🛠️ Tech
 
@@ -24,8 +24,8 @@ I am a BCA graduate from Doon Business School, Dehradun, looking for my first fu
 
 ## 🚀 Project
 
-**[Online Lost and Found System](https://github.com/Samar12110/online-lost-found-system)**  
-People report a lost or found item with a photo and a map location, search what others have posted, and the app suggests possible matches. Built with Flask, MySQL, Firebase and JavaScript.
+**[Lost and Found System](https://github.com/Samar12110/lost-and-found-system)**  
+People report a lost or found item with a photo and a map location, search what others have posted, and the app suggests possible matches between lost and found reports. Built with Flask, MySQL, Firebase and JavaScript. A college project with Anup Shahi and Nishant Kumar.
 
 ## 🎯 Current Focus
 
@@ -35,7 +35,7 @@ People report a lost or found item with a photo and a map location, search what 
 ## 📫 Contact
 
 - **Name:** Samar Vijay Singh
-- **Location:** Noida, Uttar Pradesh
+- **Location:** Patna, Bihar, India. Open to relocation
 - **Email:** singsamarvijay77@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/samar-vijay-singh
 - **GitHub:** https://github.com/Samar12110
